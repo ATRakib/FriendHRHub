@@ -1,0 +1,9 @@
+*.cache
+bin
+obj
+.config
+*.v2
+.vs
+/SaraUI/node_modules
+/*.zip
+/BloomecoMobile/_ReSharper.Caches

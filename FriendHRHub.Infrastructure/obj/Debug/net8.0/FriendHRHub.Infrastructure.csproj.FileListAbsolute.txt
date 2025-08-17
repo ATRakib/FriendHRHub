@@ -1,0 +1,14 @@
+E:\Git Projecte\FriendHRHub\FriendHRHub.Infrastructure\bin\Debug\net8.0\FriendHRHub.Infrastructure.deps.json
+E:\Git Projecte\FriendHRHub\FriendHRHub.Infrastructure\bin\Debug\net8.0\FriendHRHub.Infrastructure.runtimeconfig.json
+E:\Git Projecte\FriendHRHub\FriendHRHub.Infrastructure\bin\Debug\net8.0\FriendHRHub.Infrastructure.dll
+E:\Git Projecte\FriendHRHub\FriendHRHub.Infrastructure\bin\Debug\net8.0\FriendHRHub.Infrastructure.pdb
+E:\Git Projecte\FriendHRHub\FriendHRHub.Infrastructure\obj\Debug\net8.0\FriendHRHub.Infrastructure.csproj.AssemblyReference.cache
+E:\Git Projecte\FriendHRHub\FriendHRHub.Infrastructure\obj\Debug\net8.0\FriendHRHub.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\Git Projecte\FriendHRHub\FriendHRHub.Infrastructure\obj\Debug\net8.0\FriendHRHub.Infrastructure.AssemblyInfoInputs.cache
+E:\Git Projecte\FriendHRHub\FriendHRHub.Infrastructure\obj\Debug\net8.0\FriendHRHub.Infrastructure.AssemblyInfo.cs
+E:\Git Projecte\FriendHRHub\FriendHRHub.Infrastructure\obj\Debug\net8.0\FriendHRHub.Infrastructure.csproj.CoreCompileInputs.cache
+E:\Git Projecte\FriendHRHub\FriendHRHub.Infrastructure\obj\Debug\net8.0\FriendHRHub.Infrastructure.dll
+E:\Git Projecte\FriendHRHub\FriendHRHub.Infrastructure\obj\Debug\net8.0\refint\FriendHRHub.Infrastructure.dll
+E:\Git Projecte\FriendHRHub\FriendHRHub.Infrastructure\obj\Debug\net8.0\FriendHRHub.Infrastructure.pdb
+E:\Git Projecte\FriendHRHub\FriendHRHub.Infrastructure\obj\Debug\net8.0\FriendHRHub.Infrastructure.genruntimeconfig.cache
+E:\Git Projecte\FriendHRHub\FriendHRHub.Infrastructure\obj\Debug\net8.0\ref\FriendHRHub.Infrastructure.dll

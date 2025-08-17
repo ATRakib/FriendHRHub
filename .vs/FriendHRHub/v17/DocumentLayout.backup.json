@@ -1,0 +1,734 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Git Projecte\\FriendHRHub\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\automapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\automapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\helpers\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\helpers\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\extensions\\authorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\extensions\\authorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.application\\repository\\apprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|solutionrelative:friendhrhub.application\\repository\\apprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.application\\repository\\iapprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|solutionrelative:friendhrhub.application\\repository\\iapprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.application\\rolesubmoduleitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|solutionrelative:friendhrhub.application\\rolesubmoduleitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.application\\repository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|solutionrelative:friendhrhub.application\\repository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.application\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|solutionrelative:friendhrhub.application\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\viewmodel\\rolesubmoduleitemmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\viewmodel\\rolesubmoduleitemmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.application\\exceptions\\duplicateentityexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|solutionrelative:friendhrhub.application\\exceptions\\duplicateentityexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\helpers\\accounthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\helpers\\accounthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\viewmodel\\marketplaceitemcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\viewmodel\\marketplaceitemcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\helpers\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\helpers\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\helpers\\datehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\helpers\\datehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\helpers\\emailutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\helpers\\emailutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\helpers\\numbertowordsconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\helpers\\numbertowordsconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\helpers\\reportutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\helpers\\reportutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\helpers\\smshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\helpers\\smshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\helpers\\datatableconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\helpers\\datatableconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\viewmodel\\modulemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\viewmodel\\modulemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.application\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|solutionrelative:friendhrhub.application\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.application\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|solutionrelative:friendhrhub.application\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A60D76BC-139F-4E15-86FB-734CB548DB2B}|FriendHRHub.Infrastructure\\FriendHRHub.Infrastructure.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.infrastructure\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A60D76BC-139F-4E15-86FB-734CB548DB2B}|FriendHRHub.Infrastructure\\FriendHRHub.Infrastructure.csproj|solutionrelative:friendhrhub.infrastructure\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A60D76BC-139F-4E15-86FB-734CB548DB2B}|FriendHRHub.Infrastructure\\FriendHRHub.Infrastructure.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.infrastructure\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A60D76BC-139F-4E15-86FB-734CB548DB2B}|FriendHRHub.Infrastructure\\FriendHRHub.Infrastructure.csproj|solutionrelative:friendhrhub.infrastructure\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A60D76BC-139F-4E15-86FB-734CB548DB2B}|FriendHRHub.Infrastructure\\FriendHRHub.Infrastructure.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.infrastructure\\models\\rolesubmoduleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A60D76BC-139F-4E15-86FB-734CB548DB2B}|FriendHRHub.Infrastructure\\FriendHRHub.Infrastructure.csproj|solutionrelative:friendhrhub.infrastructure\\models\\rolesubmoduleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A60D76BC-139F-4E15-86FB-734CB548DB2B}|FriendHRHub.Infrastructure\\FriendHRHub.Infrastructure.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.infrastructure\\models\\submodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A60D76BC-139F-4E15-86FB-734CB548DB2B}|FriendHRHub.Infrastructure\\FriendHRHub.Infrastructure.csproj|solutionrelative:friendhrhub.infrastructure\\models\\submodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A60D76BC-139F-4E15-86FB-734CB548DB2B}|FriendHRHub.Infrastructure\\FriendHRHub.Infrastructure.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.infrastructure\\models\\submoduleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A60D76BC-139F-4E15-86FB-734CB548DB2B}|FriendHRHub.Infrastructure\\FriendHRHub.Infrastructure.csproj|solutionrelative:friendhrhub.infrastructure\\models\\submoduleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A60D76BC-139F-4E15-86FB-734CB548DB2B}|FriendHRHub.Infrastructure\\FriendHRHub.Infrastructure.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.infrastructure\\models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A60D76BC-139F-4E15-86FB-734CB548DB2B}|FriendHRHub.Infrastructure\\FriendHRHub.Infrastructure.csproj|solutionrelative:friendhrhub.infrastructure\\models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\viewmodel\\userbasemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\viewmodel\\userbasemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\viewmodel\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\viewmodel\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A60D76BC-139F-4E15-86FB-734CB548DB2B}|FriendHRHub.Infrastructure\\FriendHRHub.Infrastructure.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A60D76BC-139F-4E15-86FB-734CB548DB2B}|FriendHRHub.Infrastructure\\FriendHRHub.Infrastructure.csproj|solutionrelative:friendhrhub.infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\viewmodel\\myprofilemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\viewmodel\\myprofilemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\viewmodel\\rolemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\viewmodel\\rolemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.application\\exceptions\\unauthorizationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|solutionrelative:friendhrhub.application\\exceptions\\unauthorizationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.application\\exceptions\\notfoundresultexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|solutionrelative:friendhrhub.application\\exceptions\\notfoundresultexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.application\\exceptions\\modelvalidationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|solutionrelative:friendhrhub.application\\exceptions\\modelvalidationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.application\\exceptions\\invalidargumentexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|solutionrelative:friendhrhub.application\\exceptions\\invalidargumentexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.application\\exceptions\\forbiddenrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|solutionrelative:friendhrhub.application\\exceptions\\forbiddenrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.application\\exceptions\\atexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302E9A4F-2693-4AD6-BFDE-81C6298D2E24}|FriendHRHub.Application\\FriendHRHub.Application.csproj|solutionrelative:friendhrhub.application\\exceptions\\atexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\extensions\\notfoundresultexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\extensions\\notfoundresultexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|e:\\git projecte\\friendhrhub\\friendhrhub.api\\extensions\\errorhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83CE5F8C-5EFB-4E80-9054-E8246392C48B}|FriendHRHub.Api\\FriendHRHub.Api.csproj|solutionrelative:friendhrhub.api\\extensions\\errorhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AutoMapping.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\AutoMapping.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\AutoMapping.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\AutoMapping.cs*",
+              "RelativeToolTip": "FriendHRHub.Api\\AutoMapping.cs*",
+              "ViewState": "AgIAADEAAAAAAAAAAAAIwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:30:04.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RoleSubModuleItemService.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\RoleSubModuleItemService.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Application\\RoleSubModuleItemService.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\RoleSubModuleItemService.cs",
+              "RelativeToolTip": "FriendHRHub.Application\\RoleSubModuleItemService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAIA/wCkAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:17:16.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RoleSubModuleItemModel.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\ViewModel\\RoleSubModuleItemModel.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\ViewModel\\RoleSubModuleItemModel.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\ViewModel\\RoleSubModuleItemModel.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\ViewModel\\RoleSubModuleItemModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:16:47.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthorizeAttribute.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Extensions\\AuthorizeAttribute.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\Extensions\\AuthorizeAttribute.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Extensions\\AuthorizeAttribute.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\Extensions\\AuthorizeAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:15:19.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SMSHelper.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Helpers\\SMSHelper.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\Helpers\\SMSHelper.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Helpers\\SMSHelper.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\Helpers\\SMSHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:13:35.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ReportUtility.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Helpers\\ReportUtility.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\Helpers\\ReportUtility.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Helpers\\ReportUtility.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\Helpers\\ReportUtility.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:13:26.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "NumberToWordsConverter.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Helpers\\NumberToWordsConverter.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\Helpers\\NumberToWordsConverter.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Helpers\\NumberToWordsConverter.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\Helpers\\NumberToWordsConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:13:24.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EmailUtility.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Helpers\\EmailUtility.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\Helpers\\EmailUtility.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Helpers\\EmailUtility.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\Helpers\\EmailUtility.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:13:17.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DateHelper.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Helpers\\DateHelper.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\Helpers\\DateHelper.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Helpers\\DateHelper.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\Helpers\\DateHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:13:10.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DataTableConverter.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Helpers\\DataTableConverter.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\Helpers\\DataTableConverter.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Helpers\\DataTableConverter.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\Helpers\\DataTableConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:13:03.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppSettings.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Helpers\\AppSettings.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\Helpers\\AppSettings.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Helpers\\AppSettings.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\Helpers\\AppSettings.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAIwAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:12:54.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ModuleModel.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\ViewModel\\ModuleModel.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\ViewModel\\ModuleModel.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\ViewModel\\ModuleModel.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\ViewModel\\ModuleModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:11:55.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MarketPlaceItemCustomer.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\ViewModel\\MarketPlaceItemCustomer.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\ViewModel\\MarketPlaceItemCustomer.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\ViewModel\\MarketPlaceItemCustomer.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\ViewModel\\MarketPlaceItemCustomer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA3wBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:11:53.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AccountHelper.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Helpers\\AccountHelper.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\Helpers\\AccountHelper.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Helpers\\AccountHelper.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\Helpers\\AccountHelper.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:06:57.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserSession.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Helpers\\UserSession.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\Helpers\\UserSession.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Helpers\\UserSession.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\Helpers\\UserSession.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:06:20.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Repository\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Application\\Repository\\GenericRepository.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Repository\\GenericRepository.cs",
+              "RelativeToolTip": "FriendHRHub.Application\\Repository\\GenericRepository.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:00:33.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAppRepository.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Repository\\IAppRepository.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Application\\Repository\\IAppRepository.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Repository\\IAppRepository.cs",
+              "RelativeToolTip": "FriendHRHub.Application\\Repository\\IAppRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABUAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T16:59:41.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppRepository.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Repository\\AppRepository.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Application\\Repository\\AppRepository.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Repository\\AppRepository.cs",
+              "RelativeToolTip": "FriendHRHub.Application\\Repository\\AppRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T16:59:15.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Repository\\IRepository.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Application\\Repository\\IRepository.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Repository\\IRepository.cs",
+              "RelativeToolTip": "FriendHRHub.Application\\Repository\\IRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T16:53:24.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\UserService.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Application\\UserService.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\UserService.cs",
+              "RelativeToolTip": "FriendHRHub.Application\\UserService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:36:21.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Infrastructure\\Models\\Notification.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Infrastructure\\Models\\Notification.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Infrastructure\\Models\\Notification.cs",
+              "RelativeToolTip": "FriendHRHub.Infrastructure\\Models\\Notification.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwBIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:34:59.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RoleSubModuleItem.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Infrastructure\\Models\\RoleSubModuleItem.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Infrastructure\\Models\\RoleSubModuleItem.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Infrastructure\\Models\\RoleSubModuleItem.cs",
+              "RelativeToolTip": "FriendHRHub.Infrastructure\\Models\\RoleSubModuleItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:33:41.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SubModule.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Infrastructure\\Models\\SubModule.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Infrastructure\\Models\\SubModule.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Infrastructure\\Models\\SubModule.cs",
+              "RelativeToolTip": "FriendHRHub.Infrastructure\\Models\\SubModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:33:40.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Role.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Infrastructure\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Infrastructure\\Models\\Role.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Infrastructure\\Models\\Role.cs",
+              "RelativeToolTip": "FriendHRHub.Infrastructure\\Models\\Role.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:32:49.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Infrastructure\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Infrastructure\\AppDBContext.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Infrastructure\\AppDBContext.cs",
+              "RelativeToolTip": "FriendHRHub.Infrastructure\\AppDBContext.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAA3wCAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:30:28.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MyProfileModel.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\ViewModel\\MyProfileModel.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\ViewModel\\MyProfileModel.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\ViewModel\\MyProfileModel.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\ViewModel\\MyProfileModel.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA8wAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:29:43.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserBaseModel.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\ViewModel\\UserBaseModel.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\ViewModel\\UserBaseModel.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\ViewModel\\UserBaseModel.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\ViewModel\\UserBaseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:29:32.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\ViewModel\\UserModel.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\ViewModel\\UserModel.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\ViewModel\\UserModel.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\ViewModel\\UserModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:29:27.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "RoleModel.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\ViewModel\\RoleModel.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\ViewModel\\RoleModel.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\ViewModel\\RoleModel.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\ViewModel\\RoleModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:29:19.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Infrastructure\\Models\\UserProfile.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Infrastructure\\Models\\UserProfile.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Infrastructure\\Models\\UserProfile.cs",
+              "RelativeToolTip": "FriendHRHub.Infrastructure\\Models\\UserProfile.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAIwAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:26:29.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SubModuleItem.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Infrastructure\\Models\\SubModuleItem.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Infrastructure\\Models\\SubModuleItem.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Infrastructure\\Models\\SubModuleItem.cs",
+              "RelativeToolTip": "FriendHRHub.Infrastructure\\Models\\SubModuleItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:26:24.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\Controllers\\AccountController.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAMwDYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:23:03.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UnauthorizationException.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Exceptions\\UnauthorizationException.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Application\\Exceptions\\UnauthorizationException.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Exceptions\\UnauthorizationException.cs",
+              "RelativeToolTip": "FriendHRHub.Application\\Exceptions\\UnauthorizationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:22:06.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "NotFoundResultException.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Exceptions\\NotFoundResultException.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Application\\Exceptions\\NotFoundResultException.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Exceptions\\NotFoundResultException.cs",
+              "RelativeToolTip": "FriendHRHub.Application\\Exceptions\\NotFoundResultException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:22:02.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ModelValidationException.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Exceptions\\ModelValidationException.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Application\\Exceptions\\ModelValidationException.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Exceptions\\ModelValidationException.cs",
+              "RelativeToolTip": "FriendHRHub.Application\\Exceptions\\ModelValidationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:21:58.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "InvalidArgumentException.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Exceptions\\InvalidArgumentException.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Application\\Exceptions\\InvalidArgumentException.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Exceptions\\InvalidArgumentException.cs",
+              "RelativeToolTip": "FriendHRHub.Application\\Exceptions\\InvalidArgumentException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:21:54.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ForbiddenRequestException.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Exceptions\\ForbiddenRequestException.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Application\\Exceptions\\ForbiddenRequestException.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Exceptions\\ForbiddenRequestException.cs",
+              "RelativeToolTip": "FriendHRHub.Application\\Exceptions\\ForbiddenRequestException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:21:51.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DuplicateEntityException.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Exceptions\\DuplicateEntityException.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Application\\Exceptions\\DuplicateEntityException.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Exceptions\\DuplicateEntityException.cs",
+              "RelativeToolTip": "FriendHRHub.Application\\Exceptions\\DuplicateEntityException.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:21:47.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ATException.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Exceptions\\ATException.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Application\\Exceptions\\ATException.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\Exceptions\\ATException.cs",
+              "RelativeToolTip": "FriendHRHub.Application\\Exceptions\\ATException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:21:42.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\RoleService.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Application\\RoleService.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Application\\RoleService.cs",
+              "RelativeToolTip": "FriendHRHub.Application\\RoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:20:36.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "NotFoundResultException.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Extensions\\NotFoundResultException.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\Extensions\\NotFoundResultException.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Extensions\\NotFoundResultException.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\Extensions\\NotFoundResultException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:20:20.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ErrorHandlerMiddleware.cs",
+              "DocumentMoniker": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Extensions\\ErrorHandlerMiddleware.cs",
+              "RelativeDocumentMoniker": "FriendHRHub.Api\\Extensions\\ErrorHandlerMiddleware.cs",
+              "ToolTip": "E:\\Git Projecte\\FriendHRHub\\FriendHRHub.Api\\Extensions\\ErrorHandlerMiddleware.cs",
+              "RelativeToolTip": "FriendHRHub.Api\\Extensions\\ErrorHandlerMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T12:20:17.473Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
